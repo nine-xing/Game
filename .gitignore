@@ -26,3 +26,6 @@ Desktop.ini
 # JetBrains Rider
 .idea/
 *.sln.iml
+
+# Local report/tooling directory (kept locally only)
+/rb/
