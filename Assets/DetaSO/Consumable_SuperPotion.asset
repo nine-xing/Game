@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cc4442a6786318841be1128801d679bf, type: 3}
+  m_Name: Consumable_SuperPotion
+  m_EditorClassIdentifier: 
+  name: "\u68D2\u68D2\u7CD6\uFF1F"
+  itemType: 1
+  description: "\u597D\u50CF\u53EF\u4EE5\u6062\u590D\u4F53\u529B\uFF0C\u4F46\u771F\u7684\u80FD\u5403\u5417\uFF1F"
+  propertyList:
+  - propertyType: 0
+    value: 25
+  icon: {fileID: 21300000, guid: dae5ce338503263428eee48e4af11bb5, type: 3}
+  prefab: {fileID: 6681677495710296659, guid: b59316837821cf64fbd2e9694ece02e3, type: 3}
